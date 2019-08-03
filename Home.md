@@ -26,7 +26,7 @@ Maintain structure your source code files according to the following guidelines:
 * All non-public headers should be placed `boost/astronomy/detail` or `boost/astronomy/<component>/detail`.
 * All public definitions should reside in scope of `namespace boost { namespace astronomy {...}}`.
 * All non-public definitions should reside in scope of `namespace boost { namespace astronomy { namespace detail {...}}}`.
-* Write your code to fit within **90** columns of text.
+* Write your code to fit within **100** columns of text.
 * Use [EditorConfig](https://editorconfig.org) for your editor and enable [.editorconfig](https://github.com/boostorg/gil/blob/develop/.editorconfig) to:
     * Indent with **4 spaces** and no tabs.
     * Trim any trailing whitespaces.
