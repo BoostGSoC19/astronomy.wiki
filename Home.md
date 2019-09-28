@@ -21,13 +21,13 @@ Maintain structure your source code files according to the following guidelines:
     ...
     #endif
     ```
-* Make sure each [header is self-contained](https://github.com/boostorg/gil/wiki/Include-Directives-Order), i.e. that they include all headers they need.
+* Make sure each header is self-contained, i.e. that they include all headers they need.
 * All public headers should be placed in `boost/astronomy/` or `boost/astronomy/<component>/`.
 * All non-public headers should be placed `boost/astronomy/detail` or `boost/astronomy/<component>/detail`.
 * All public definitions should reside in scope of `namespace boost { namespace astronomy {...}}`.
 * All non-public definitions should reside in scope of `namespace boost { namespace astronomy { namespace detail {...}}}`.
 * Write your code to fit within **100** columns of text.
-* Use [EditorConfig](https://editorconfig.org) for your editor and enable [.editorconfig](https://github.com/boostorg/gil/blob/develop/.editorconfig) to:
+* Use [EditorConfig](https://editorconfig.org) for your editor and enable [.editorconfig](https://github.com/BoostGSoC19/astronomy/blob/develop/.editorconfig) to:
     * Indent with **4 spaces** and no tabs.
     * Trim any trailing whitespaces.
 * Do not increases the indentation level within namespace.
